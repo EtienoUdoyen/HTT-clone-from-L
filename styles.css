@@ -47,3 +47,14 @@ body {
     button:hover {
       background: #218838;
     }
+    
+/* my edits */
+    .red {
+      background: red;
+      padding: 10px;
+      color: white;
+      border-radius: 4px;
+      font-size: 16px;
+      width: 100%;
+    }
+    
